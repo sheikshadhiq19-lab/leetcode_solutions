@@ -5,20 +5,13 @@
 #         self.next = next
 class Solution(object):
     def middleNode(self, head):
-        c=0
-        temp=head
-        if head is None:
-            return None
-        while temp:
-            temp=temp.next
-            c+=1
-
-        mid=c//2 
-        temp=head
-        while mid>0:
-            temp=temp.next
-            mid-=1
-        return temp
+        slow = head
+        fast = head
+        while fast and fast.next :
+            slow = slow.next 
+            fast = fast.next.next
+        return slow
+        
         
 
         
