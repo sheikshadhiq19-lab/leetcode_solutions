@@ -13,11 +13,11 @@ class Solution(object):
             temp=temp.next
             c+=1
 
-        l1=c//2 + 1
+        mid=c//2 + 1
         temp=head
-        while l1>1:
+        while mid>1:
             temp=temp.next
-            l1-=1
+            mid-=1
         return temp
         
 
