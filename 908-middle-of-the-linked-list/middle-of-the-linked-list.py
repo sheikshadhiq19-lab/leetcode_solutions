@@ -5,11 +5,11 @@
 #         self.next = next
 class Solution(object):
     def middleNode(self, head):
-        c=1
+        c=0
         temp=head
         if head is None:
             return None
-        while temp.next:
+        while temp:
             temp=temp.next
             c+=1
 
