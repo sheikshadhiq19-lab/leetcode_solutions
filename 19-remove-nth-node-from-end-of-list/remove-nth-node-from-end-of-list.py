@@ -21,5 +21,4 @@ class Solution(object):
             temp.next=temp.next.next
             return head
         else:
-            head=head.next
-            return head
+            return head.next
